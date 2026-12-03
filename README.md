@@ -87,13 +87,6 @@
 
 <br/>
 
-## 🎓 Education
-
-- SKALA Cloud 1기 수료 (2026.06)
-- 한성대학교 (2022.03 – 2026.08)
-
-<br/>
-
 ## 🏆 Achievements
 ![GitHub Trophy](./profile/trophy.svg)
 

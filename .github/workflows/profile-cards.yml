@@ -30,6 +30,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Trophy
+        continue-on-error: true
         uses: ryo-ma/github-profile-trophy@v1.0
         with:
           username: ${{ github.repository_owner }}
