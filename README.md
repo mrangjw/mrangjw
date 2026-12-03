@@ -73,7 +73,6 @@
 | [**OnRamp**](https://github.com/OnRamp-2026) | 운영 조직 온보딩·운영지식 RAG 챗봇 · EKS 배포 | PM · RAG 코어 · FE | 2026.05 – 06 |
 | [**OpenTraum**](https://github.com/OpenTraum) | 멀티테넌트 티켓팅 · MSA 7개 · EKS · CDC / Outbox / SAGA | 인프라 · 백엔드 · FE | 2026.02 – 05 |
 | [**NongBoard**](https://github.com/mrangjw/NongBoard) | 농산물 40품목 도매가 멀티 에이전트 · Lightsail 운영 · [서비스](http://3.38.86.23/) | 1인 개발 | 2026.10 |
-| [**mycharts**](https://github.com/mrangjw/mycharts) | Helm Chart 저장소 | | 2026 |
 
 <details>
 <summary>이전 프로젝트 (2024 – 2025)</summary>
@@ -83,7 +82,6 @@
 | [PoseSync](https://github.com/mrangjw/PoseSync-FE) | 운동 자세 분석 · 2025 한성대 캡스톤 |
 | [FarmON](https://github.com/mrangjw/FarmON-FE) | 농업 전문가 매칭 플랫폼 |
 | [Reflog](https://github.com/mrangjw/Reflog-FE) | 학습 회고 플랫폼 |
-| [CatchCrime](https://github.com/mrangjw/CatchCrime) | 데이터베이스 설계 팀프로젝트 |
 
 </details>
 
@@ -92,21 +90,21 @@
 ## 🎓 Education
 
 - SKALA Cloud 1기 수료 (2026.06)
-- 한성대학교
+- 한성대학교 (2022.03 – 2026.08)
 
 <br/>
 
 ## 🏆 Achievements
-![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=mrangjw&theme=flat&column=4&margin-w=15&margin-h=15&no-frame=true&rank=A,AAA,AA&no-bg=true)
+![GitHub Trophy](./profile/trophy.svg)
 
 <br/>
 
 ## 📊 GitHub Stats
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=mrangjw&show_icons=true&theme=vue&cache_seconds=1800)
+![GitHub stats](./profile/stats.svg)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mrangjw&layout=compact&theme=vue&hide_border=true&cache_seconds=1800)](https://github.com/mrangjw)
+[![Top Langs](./profile/top-langs.svg)](https://github.com/mrangjw)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=mrangjw&theme=vue&hide_border=true)](https://git.io/streak-stats)
 
